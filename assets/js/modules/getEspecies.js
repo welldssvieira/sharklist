@@ -2,10 +2,11 @@ import { especies } from "../../../data/species.js";
 
 function getEspecies() {
     const containerCatalogo = document.getElementById("catalogo_content");
+    
 if (!containerCatalogo) return;
 
-    const cardsHTML = especies.map(especie => `
-        <a href="pages/species/species.html" data-aos="fade-up" data-aos-duration="2000" data-aos-delay="300" target="_self" class="catalogo_card">
+    const cardsHTML = especies.map((especie, index) => `
+        <a href="pages/species/species.html" data-aos="fade-up" data-aos-duration="2000" data-aos-delay="300" target="_self" class="catalogo_card" onclick="localStorage.setItem('especieId', ${index})">
             <header class="card_header">
                 <div class="card_header_title">
                     <h3>${especie.name}</h3>

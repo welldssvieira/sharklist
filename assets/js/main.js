@@ -1,8 +1,26 @@
 import { initAOS } from "./modules/aos.js";
 import { initHeaderScroll } from "./components/header.js";
+import { createSpecie } from "./modules/species/createHeader.js";
+import { createData } from "./modules/species/createData.js";
+import { createVision } from "./modules/species/createVision.js";
+import { createTaxonomy } from "./modules/species/createTaxonomy.js";
+import { createHabitat } from "./modules/species/createHabitat.js";
+import { createAlimentation } from "./modules/species/createAlimentation.js";
+import { createReproduction } from "./modules/species/createReproduction.js";
+import { createCuriosities } from "./modules/species/createCuriosities.js";
+import { createGallery } from "./modules/species/createGalery.js";
+import { createBanner } from "./modules/species/createBanner.js";
 import "./modules/getEspecies.js";
-import {renderProfile} from "./modules/createProfile.js";
 
 initAOS();
 initHeaderScroll();
-renderProfile();
+createSpecie();
+createData();
+createVision();
+createTaxonomy();
+createHabitat();
+createAlimentation();
+createReproduction();
+createCuriosities();
+createGallery();
+createBanner();

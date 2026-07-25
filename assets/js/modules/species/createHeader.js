@@ -1,21 +1,17 @@
-import { especies } from "../../../data/species.js";
+import { especies } from "../../../../data/species.js";
 
-export function renderProfile() {
 
-    // const imageBanner = document.getElementById("main_content_specie");
-    // imageBanner.src = especies[0].imageBanner;
+export function createSpecie() {
 
-    // const headerSpecie = document.getElementById("header_specie");
-    // headerSpecie.innerHTML = '';
-    // headerSpecie.innerHTML = renderHeader();
+    const specieContainer = document.getElementById("header_specie");
 
-}
+    if (!specieContainer) return;
 
-function renderHeader() {
+    const specieId = localStorage.getItem("especieId");
 
-    const especie = especies[0];
+    const especie = especies[specieId];
 
-    return `
+    specieContainer.innerHTML = `
         <div class="specie_order_family">
             <p class="order">${especie.order}</p>
             <span class="point"></span>
@@ -31,7 +27,10 @@ function renderHeader() {
             <span class="badge">
                 IUCN ${especie.iucn.status}
             </span>
-            <p class="status_conservacao">${especie.iucn.label}</p>
+
+            <p class="status_conservacao">
+                ${especie.iucn.label}
+            </p>
         </div>
     `;
 }

@@ -19,7 +19,7 @@
     flex-direction: column;
     align-items: center;
     justify-content: center;
-    background: url('../../images/sharks/carcharodon_carcharias/banner.jpg');
+    /* background: url('../../images/sharks/carcharodon_carcharias/banner.jpg'); */
     background-size: cover;
     background-position: center;
     background-repeat: no-repeat;
